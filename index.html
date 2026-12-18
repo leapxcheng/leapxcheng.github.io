@@ -37,35 +37,58 @@
             <section class="section card">
                 <h2>News</h2>
                 <div class="news-list">
+                    <p><span class="tag paper">Paper</span> 2 papers (HyperRecCo, SenseMaker) accepted by ICLR 2027. <span class="date">Dec., 2026</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “From Evidence to Parameters: Query-Conditioned Parametric RAG for Medical Question Answering” has been accepted by AAAI 2027. <span class="date">Dec., 2026</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “UniGFM-RAG: Unify Graph Foundation Models and Large Language Models for End-to-End Retrieval and Reasoning” has been accepted by IEEE TKDE 2026. <span class="date">Nov., 2026</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “Hybrid-IR: Dual-Path Hybrid Retrieval with Iterative Reasoning for Complex Medical Question Answering” has been accepted by ECML PKDD 2026. <span class="date">May, 2026</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “NeRS: Negative Relational Smoothing for Graph Contrastive Learning” has been accepted by Pattern Recognition (PR). <span class="date">Apr., 2026</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge” has been accepted by ICLR 2026. <span class="date">Jan., 2026</span></p>
+                </div>
+
+                <details class="news-more">
+                    <summary>More News (2025)</summary>
+                    <div class="news-list">
                     <p><span class="tag paper">Paper</span> Our paper “Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning” has been accepted by AAAI 2026. <span class="date">Dec., 2025</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “Graph Stochastic Neural Process for Inductive Few-shot Knowledge Graph Completion” has been accepted by Transactions on Intelligent Systems and Technology (TIST). <span class="date">Oct., 2025</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “GFM-RAG: Graph Foundation Model for Retrieval Augmented Generation” has been accepted by NeurIPS 2025. <span class="date">Sep., 2025</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “CortexDebate: Debating Sparsely and Equally for Multi-Agent Debate” has been accepted by ACL Findings 2025. <span class="date">May, 2025</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “Graph-constrained Reasoning: Faithful Reasoning on Knowledge Graphs with Large Language Models” has been accepted by ICML 2025. <span class="date">May, 2025</span></p>
                     <p><span class="tag paper">Paper</span> Our paper “Graph Retrieval-Augmented LLM for Conversational Recommendation Systems” has been accepted by PAKDD 2025. <span class="date">Mar., 2025</span></p>
+                    </div>
+                </details>
+
+                <details class="news-more">
+                    <summary>More News (2024 and before)</summary>
+                    <div class="news-list">
                     <p><span class="tag paper">Paper</span> Our paper “Towards Few-shot Inductive Link Prediction on Knowledge Graphs: A Relational Anonymous Walk-guided Neural Process Approach” has been accepted by ECML PKDD 2023. <span class="date">Jun., 2023</span></p>
                     <p><span class="tag contest">Contest</span> Our team won the 3rd prize of Jittor AI competition! <span class="date">Jul., 2022</span></p>
-                </div>
+                    </div>
+                </details>
             </section>
 
             <section class="section card">
                 <h2>Preprints</h2>
-                 <ul class="pub">
-                    <li>
-                        <a href="https://arxiv.org/abs/2609.32327">HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning.</a> <br />
-                        <b>Zicheng Zhao</b>, Linhao Luo, Junnan Dong, Haoran Luo, Xiaoli Li, Shirui Pan, Chen Gong.<br />
-                        <!-- <span class="venue">ECML PKDD 2026 (CCF-B).</span> <br /> -->
-                    </li>
-                </ul>
             </section>
             
             <section class="section">
                 <h2>Selected Publications</h2>
+                <p class="note">* indicates equal contribution.</p>
+
+                 <ul class="pub">
+                    <li>
+                        <a href="https://arxiv.org/abs/2609.32327">HyperReCo: Retrieving and Connecting Evidence with Hypergraph Neural Networks for LLM Multi-hop Reasoning.</a> <br />
+                        <b>Zicheng Zhao</b>, Linhao Luo, Junnan Dong, Haoran Luo, Xiaoli Li, Shirui Pan, Chen Gong.<br />
+                        <span class="venue">ICLR 2027 (CCF-A).</span> <br />
+                    </li>
+                </ul>
+
+                <ul class="pub">
+                    <li>
+                        <a>Don't Wear Too Many Hats: Capability Modularization for Multi-Document Analytical Question Answering.</a> <br />
+                        Yiliu Sun, Jiaxi Cao, <b>Zicheng Zhao</b>, Yongkang Chen, Wei Liu, JIE YANG, Linyang Li, Chen Gong.<br />
+                        <span class="venue">ICLR 2027 (CCF-A).</span> <br />
+                    </li>
+                </ul>
                 
                 <ul class="pub">
                     <li>
@@ -136,7 +159,6 @@
                     </li>
                 </ul>
 
-                <p class="note">* indicates equal contribution.</p>
             </section>
 
             <section class="section card">
@@ -368,6 +390,48 @@
         border: 1px solid rgba(226, 232, 240, 0.9);
         border-radius: 16px;
         background: linear-gradient(135deg, rgba(248, 250, 252, 0.92), rgba(239, 246, 255, 0.72));
+    }
+
+    .news-more {
+        margin-top: 14px;
+    }
+
+    .news-more > summary {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 14px;
+        border: 1px solid rgba(37, 99, 235, 0.22);
+        border-radius: 999px;
+        color: #2563eb;
+        background: #ffffff;
+        font-weight: 800;
+        cursor: pointer;
+        list-style: none;
+        user-select: none;
+        transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .news-more > summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .news-more > summary::before {
+        content: "▸";
+        transition: transform 0.2s ease;
+    }
+
+    .news-more[open] > summary::before {
+        transform: rotate(90deg);
+    }
+
+    .news-more > summary:hover {
+        color: #ffffff;
+        background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    }
+
+    .news-more > .news-list {
+        margin-top: 12px;
     }
 
     .tag {
